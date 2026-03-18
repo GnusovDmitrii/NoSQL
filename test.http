@@ -1,0 +1,34 @@
+### Создание пользователя
+POST http://localhost:8080/api/users
+Content-Type: application/json
+
+{
+  "name": "Иван Петров",
+  "email": "ivan@example.com",
+  "age": 25
+}
+
+### Получение всех пользователей
+GET http://localhost:8080/api/users
+
+### Получение пользователя по ID
+GET http://localhost:8080/api/users/ID_ПОЛЬЗОВАТЕЛЯ
+
+### Поиск по имени
+GET http://localhost:8080/api/users/search/by-name?name=Иван
+
+### Поиск по возрасту
+GET http://localhost:8080/api/users/search/by-age?min=20&max=30
+
+### Обновление пользователя
+PUT http://localhost:8080/api/users/ID_ПОЛЬЗОВАТЕЛЯ
+Content-Type: application/json
+
+{
+  "name": "Иван Сидоров",
+  "email": "ivan@example.com",
+  "age": 26
+}
+
+### Удаление пользователя
+DELETE http://localhost:8080/api/users/ID_ПОЛЬЗОВАТЕЛЯ
